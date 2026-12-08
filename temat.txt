@@ -1,0 +1,33 @@
+Temat: Symulacja ligi piłkarskiej
+Sugerowana liczebność zespołu: 3 osoby
+Opis: Należy zasymulować rozgrywki pełnego sezonu ligi piłkarskiej jednego z krajów 
+Europy (może być polska Ekstraklasa). Dane każdego zespołu powinny być 
+reprezentowane przez odpowiednią strukturę. Wyniki każdego meczu też powinien być 
+zaimplementowany jako struktura. Parametry drużyn (nazwa, siła itp.) powinny być 
+wczytywane z pliku wejściowego do np. wybranego kontenera (std::vector, std::map). 
+Każda drużyna gra z każdą u siebie i na wyjeździe. Siła poszczególnych zespołów musi 
+być odpowiednio reprezentowana, np. na podstawie aktualnego rankingu ELO. Należy 
+symulować nie tylko typ rozstrzygnięcia: (wygrana, remis, przegrana), ale również wynik, 
+tj. liczbę strzelonych goli. W tym celu można np. podzielić czas trwania meczu na równe 
+odstępy czasu, np. 15 minut i określić wg rankingu ELO prawdopodobieństwo strzelenia 
+gola w każdym kwadransie spotkania przez daną drużynę. Wynik 0 - 0 jest jak najbardziej 
+możliwy. Można symulację rozbudować w sposób bardziej zaawansowany. Np. daną 
+drużynę może cechować wyjątkowo dobra postawa u w meczach u siebie (np. Wisła 
+Kraków). Albo: niektóre drużyny mogą prezentować znaczną losowość formy a inne
+mniejszą. Można symulować inne scenariusze np. to że Jagiellonia Białystok nie będzie 
+grała na wiosnę w europejskich pucharach przez co jej siła wzrośnie w drugiej połowie 
+sezonu. Po przeprowadzeniu rozgrywek w ramach jednego sezonu można symulację 
+przeprowadzić np. 100 000 razy i obliczyć prawdopodobieństwo zajęcia przez każdą 
+drużynę danego miejsca w tabeli. Wynikiem (dla Ekstraklasy) ma być tablica 18 x 18 
+gdzie każdej drużynie zostanie przypisane prawdopodobieństwo zajęcia danego miejsca 
+w tabeli, oraz np. prawdopodobieństwo spadku z ligi. Sposób przeprowadzenia 
+symulacji jest w zasadzie dowolny. Tutaj podano jedynie przykład realizacji.
+2. Temat: Symulacja mistrzostw Europy w piłce nożnej
+Sugerowana liczebność zespołu: 3 osoby
+Opis: Temat podobny jak symulacja ligi piłkarskiej - należy zapoznać się z opisem tego 
+zadania, jednakże nieco bardziej skomplikowany z uwagi na konieczność implementacji 
+poszczególnych faz mistrzostw (faza grupowa i faza pucharowa). Po implementacji 
+całych rozgrywek należy przeprowadzić wielokrotną symulację (np. 100 00 razy) i 
+określić prawdopodobieństwo że dana drużyna: wygra mistrzostwo, dojdzie do finału, 
+wyjdzie z grupy. Parametry drużyn (nazwa, siła itp.) powinny być wczytywane z pliku 
+wejściowego do np. wybranego kontenera (std::vector, std::map)
