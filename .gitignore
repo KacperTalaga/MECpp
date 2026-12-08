@@ -1,0 +1,25 @@
+# Build
+/build/
+/out/
+/cmake-build-*/
+CMakeUserPresets.json
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Generated documentation (regenerate: python tools/render_diagrams.py)
+docs/analysis/diagrams.html
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local agent settings
+.claude/settings.local.json
