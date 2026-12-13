@@ -430,7 +430,8 @@ classDiagram
         +writeTimelineCsv(dir, TimelinePoints, teams) void
     }
     class JsonReport {
-        +write(Stats, metadata, path) void
+        <<functions>>
+        +writeJsonReport(file, Stats, teams, ReportMetadata) void
     }
 
     class chunkSeed {
