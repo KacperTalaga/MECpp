@@ -139,6 +139,7 @@ classDiagram
         +int goalsB
         +bool extraTime
         +optional~PenaltyShootout~ penalties
+        +isDraw() bool
         +winner() TeamId
     }
 
@@ -186,6 +187,7 @@ classDiagram
     class Rng {
         -mt19937_64 engine_
         +Rng(uint64 seed)
+        +nextU64() uint64
         +uniform01() double
         +bernoulli(double p) bool
         +poisson(double lambda) int
@@ -194,8 +196,8 @@ classDiagram
 
     class InputError {
         <<exception>>
-        +string file
-        +int line
+        +file() string
+        +line() int
         +what() string
     }
 
@@ -212,6 +214,8 @@ classDiagram
     FixedResults o-- MatchResult
     TournamentOutcome o-- MatchResult
 ```
+
+Poza klasami `core/` udostępnia: `TeamId = std::uint16_t`, stałe `kTeamCount`, `kGroupCount`, `kTeamsPerGroup`, `kGroupMatchCount`, `kMatchCount`, funkcje `groupIndex()` / `groupLetter()`, `stageOfMatch(matchNumber)`, tablicę `kTimelineCutoffs` (punkty osi czasu) oraz `splitMix64()` i `chunkSeed(seed, chunkIndex)` do wyznaczania seedów paczek Monte Carlo.
 
 ## 4. Diagram klas — `model/` i `io/` (Osoba A)
 
