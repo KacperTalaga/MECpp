@@ -417,11 +417,17 @@ classDiagram
     }
 
     class ConsoleReport {
-        +print(Stats, teams, options) void
+        <<functions>>
+        +printSummary(out, Stats, teams) void
+        +printGroups(out, Stats, teams) void
+        +printTopFinals(out, Stats, teams, count) void
+        +printRoundOf16Opponents(out, Stats, teams, team, count) void
+        +printSingleTournament(out, TournamentOutcome, teams) void
     }
     class CsvReport {
-        +write(Stats, dir) void
-        +writeTimeline(timeline, dir) void
+        <<functions>>
+        +writeCsvReports(dir, Stats, teams) void
+        +writeTimelineCsv(dir, TimelinePoints, teams) void
     }
     class JsonReport {
         +write(Stats, metadata, path) void
@@ -439,6 +445,7 @@ classDiagram
     Timeline ..> Runner
     ConsoleReport ..> Stats
     CsvReport ..> Stats
+    CsvReport ..> Timeline
     JsonReport ..> Stats
 ```
 
