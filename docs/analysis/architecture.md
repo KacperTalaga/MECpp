@@ -372,30 +372,34 @@ classDiagram
 
     class RunnerOptions {
         <<struct>>
-        +int runs
+        +int64 runs
         +int threads
         +uint64 seed
-        +int chunkSize
+        +int64 chunkSize
     }
 
     class Runner {
         -const ITournament& tournament_
-        -const vector~Team~& teams_
         -RunnerOptions options_
         +run(FixedResults) Stats
-        -runChunk(int chunkIndex, FixedResults) Stats
+        +options() RunnerOptions
     }
 
     class Stats {
-        +int runs
-        +reached[team][stage]
-        +groupPosition[team][4]
-        +advancedAsThird[team]
-        +map finals
-        +r16Opponent[team][team]
+        -reached_[team][stage]
+        -groupPosition_[team][4]
+        -advancedAsThird_[team]
+        -map finals_
+        -roundOf16Opponent_[team][team]
         +record(TournamentOutcome) void
         +merge(Stats) void
-        +probability(count) Estimate
+        +runs() int64
+        +reachedCount(team, stage) int64
+        +championCount(team) int64
+        +groupPositionCount(team, place) int64
+        +advancedAsThirdCount(team) int64
+        +finals() map
+        +roundOf16OpponentCount(team, opponent) int64
     }
 
     class Estimate {
@@ -406,8 +410,10 @@ classDiagram
     }
 
     class Timeline {
-        +checkpoints(FixedResults) vector~Checkpoint~
-        +run(Runner&, FixedResults) vector~CheckpointStats~
+        <<functions>>
+        +timelineCheckpoints(FixedResults) vector~Checkpoint~
+        +resultsUpTo(FixedResults, int) FixedResults
+        +runTimeline(Runner&, FixedResults) vector~TimelinePoint~
     }
 
     class ConsoleReport {
@@ -421,15 +427,15 @@ classDiagram
         +write(Stats, metadata, path) void
     }
 
-    class SplitMix64 {
-        +next() uint64
-        +seedForChunk(seed, i) uint64$
+    class chunkSeed {
+        <<core function>>
+        +chunkSeed(seed, chunkIndex) uint64
     }
 
     Runner --> RunnerOptions
     Runner ..> Stats : creates
-    Runner ..> SplitMix64
-    Stats ..> Estimate
+    Runner ..> chunkSeed
+    Stats ..> Estimate : estimate(count, runs)
     Timeline ..> Runner
     ConsoleReport ..> Stats
     CsvReport ..> Stats
