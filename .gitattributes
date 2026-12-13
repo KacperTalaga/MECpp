@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bat eol=crlf
+
+# CSV fixtures must stay byte-for-byte (CRLF / BOM tests are real).
+data/*.csv -text
+tests/**/data/* -text
