@@ -19,3 +19,11 @@ FetchContent_Declare(
     GIT_TAG v3.11.3
     GIT_SHALLOW TRUE)
 FetchContent_MakeAvailable(nlohmann_json)
+
+# Command-line parsing (app).
+FetchContent_Declare(
+    CLI11
+    GIT_REPOSITORY https://github.com/CLIUtils/CLI11.git
+    GIT_TAG v2.4.2
+    GIT_SHALLOW TRUE)
+FetchContent_MakeAvailable(CLI11)
