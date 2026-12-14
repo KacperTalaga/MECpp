@@ -47,6 +47,7 @@ flowchart LR
 ```
 
 Numery meczów 1–36 (kolejność dni i grup) — stała tabela w `euro24_format.cpp`, przepisana z oficjalnego terminarza.
+Numeracja idzie kolejkami (1–12, 13–24, 25–36), ale w obrębie kolejki **nie jest ściśle chronologiczna** (np. mecz 5 to SRB–ENG, mecz 7 to POL–NED, choć POL–NED grano wcześniej). Oś czasu korzysta tylko z granic kolejek, więc to jej nie dotyczy.
 
 ## 4. Trzecie miejsca
 
@@ -77,15 +78,15 @@ flowchart LR
     m39["39: 1B – 3A/D/E/F"] --> m45
     m41["41: 1F – 3A/B/C"] --> m46
     m42["42: 2D – 2E"] --> m46
-    m38["38: 2A – 2B"] --> m47
-    m40["40: 1C – 3D/E/F"] --> m47
-    m43["43: 1E – 3A/B/C/D"] --> m48
-    m44["44: 1D – 2F"] --> m48
+    m43["43: 1E – 3A/B/C/D"] --> m47
+    m44["44: 1D – 2F"] --> m47
+    m38["38: 2A – 2B"] --> m48
+    m40["40: 1C – 3D/E/F"] --> m48
 
     m45["45: QF<br/>W39 – W37"] --> m49
     m46["46: QF<br/>W41 – W42"] --> m49
-    m47["47: QF<br/>W40 – W38"] --> m50
-    m48["48: QF<br/>W43 – W44"] --> m50
+    m47["47: QF<br/>W43 – W44"] --> m50
+    m48["48: QF<br/>W40 – W38"] --> m50
 
     m49["49: SF<br/>W45 – W46"] --> m51
     m50["50: SF<br/>W47 – W48"] --> m51
@@ -93,8 +94,8 @@ flowchart LR
     m51(["51: FINAŁ<br/>W49 – W50"])
 ```
 
-**Kontrola z rzeczywistością (2024):** ćwierćfinały Hiszpania–Niemcy (45), Portugalia–Francja (46), Anglia–Szwajcaria (47),
-Holandia–Turcja (48); półfinały Hiszpania–Francja, Anglia–Holandia; finał Hiszpania–Anglia 2:1.
+**Kontrola z rzeczywistością (2024):** ćwierćfinały Hiszpania–Niemcy (45), Portugalia–Francja (46), Holandia–Turcja (47),
+Anglia–Szwajcaria (48); półfinały Hiszpania–Francja, Anglia–Holandia; finał Hiszpania–Anglia 2:1.
 
 ## 6. Zależności obsady meczów (do walidacji scenariuszy)
 
@@ -112,10 +113,10 @@ flowchart BT
     m39["39"] --> m45
     m41["41"] --> m46["46"]
     m42["42"] --> m46
-    m38["38"] --> m47["47"]
-    m40["40"] --> m47
-    m43["43"] --> m48["48"]
-    m44["44"] --> m48
+    m43["43"] --> m47["47"]
+    m44["44"] --> m47
+    m38["38"] --> m48["48"]
+    m40["40"] --> m48
     m45 --> m49["49"]
     m46 --> m49
     m47 --> m50["50"]
@@ -125,3 +126,20 @@ flowchart BT
 ```
 
 Ustalony wynik meczu `k` jest dozwolony tylko, gdy ustalone są **wszystkie** mecze leżące poniżej `k` w tym grafie.
+
+## 7. Tie-breakery w grupie — jak są zaimplementowane
+
+Kod: `tournament/standings.cpp` (`rankGroup`). Przy równej liczbie punktów (regulamin UEFA EURO 2024, art. 18):
+
+1. (a)–(c) punkty, różnica bramek i bramki zdobyte **w meczach między zainteresowanymi drużynami** (mini-tabela całej grupy remisujących, nie porównania parami);
+2. (d) jeśli część drużyn nadal jest równa — kroki (a)–(c) **ponownie, tylko dla nich** (rekurencja);
+3. (e)–(f) różnica bramek i bramki zdobyte we wszystkich meczach grupy;
+4. (g) karne między dwiema drużynami w ostatniej kolejce — **pomijamy**;
+5. (h) fair play — **pomijamy**;
+6. (i) ranking eliminacji zastępujemy **wyższym ELO przed turniejem**, potem **kodem drużyny alfabetycznie**.
+
+Brak losowania: w pełni ustalona grupa zawsze daje tę samą tabelę, dzięki czemu `validate()` może wyliczyć obsadę 1/8.
+
+**Znany skutek uproszczenia:** w grupie C w 2024 r. Dania wyprzedziła Słowenię dzięki punktom fair play. U nas wyprzedza ją dzięki wyższemu ELO — wynik ten sam, powód inny (test „EURO 2024 group C” mówi to wprost).
+
+Ranking trzecich miejsc (`third_place.cpp`): punkty → różnica bramek → bramki → zwycięstwa → ELO → kod (fair play pominięte).
