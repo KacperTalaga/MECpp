@@ -1,9 +1,19 @@
 # eurosim_app_lib holds everything except main(), so it can be tested.
-# TODO(osoba-c): add app.cpp (runApp) and the eurosim executable (main.cpp) once the
-# io, model and tournament modules are available (plan C6).
+# app is the only place that knows the concrete classes of every module (AGENTS.md 2.1).
 add_library(eurosim_app_lib
-    cli.cpp)
+    cli.cpp
+    app.cpp)
 target_include_directories(eurosim_app_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(eurosim_app_lib
     PUBLIC CLI11::CLI11
-    PRIVATE eurosim_warnings)
+    PRIVATE
+        eurosim_core
+        eurosim_io
+        eurosim_model
+        eurosim_tournament
+        eurosim_montecarlo
+        eurosim_report
+        eurosim_warnings)
+
+add_executable(eurosim main.cpp)
+target_link_libraries(eurosim PRIVATE eurosim_app_lib eurosim_warnings)
