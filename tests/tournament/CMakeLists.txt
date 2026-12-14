@@ -5,4 +5,5 @@ eurosim_add_test_suite(tournament
     bracket_test.cpp
     euro24_tournament_test.cpp
     validate_test.cpp
-    LINKS eurosim_tournament eurosim_test_support)
+    real_euro2024_test.cpp
+    LINKS eurosim_tournament eurosim_test_support eurosim_io eurosim_model)
