@@ -3,4 +3,5 @@ eurosim_add_test_suite(tournament
     standings_test.cpp
     third_place_test.cpp
     bracket_test.cpp
+    euro24_tournament_test.cpp
     LINKS eurosim_tournament eurosim_test_support)
