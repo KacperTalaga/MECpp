@@ -1,10 +1,11 @@
 #include "eurosim/testing/test_teams.hpp"
 #include "eurosim/tournament/standings.hpp"
-#include "tournament_test_helpers.hpp"
 
 #include <catch2/catch_test_macros.hpp>
 
 #include <array>
+
+#include "tournament_test_helpers.hpp"
 
 namespace core = eurosim::core;
 using eurosim::testing::makeTestTeams;
@@ -63,7 +64,8 @@ TEST_CASE("Reapplied head-to-head separates the remaining pair", "[tournament][t
     const auto teams = makeTestTeams();
     // A–B 1–0, C–D 1–0, B–D 1–2, A–C 1–0, D–A 0–2, B–C 1–0.
     // A 9 pts. B, C, D 3 pts. Mini-league B/C/D: all 3 pts, GD 0; goals: B 2, C 1, D 2 -> C last.
-    // Reapply to {B, D}: D beat B 2–1 -> D above B, although B has the better overall GD (-1 vs -2).
+    // Reapply to {B, D}: D beat B 2–1 -> D above B, although B has the better overall GD (-1 vs
+    // -2).
     const auto matches = groupMatches(kGroupA, {{{1, 0}, {1, 0}, {1, 2}, {1, 0}, {0, 2}, {1, 0}}});
     REQUIRE(rankGroup(groupTeams(kGroupA), matches, teams) ==
             std::array<core::TeamId, 4>{GER, SUI, SCO, HUN});
@@ -120,6 +122,5 @@ TEST_CASE("Ranking does not depend on the order of the group teams", "[tournamen
     const auto teams = makeTestTeams();
     const auto matches = groupMatches(kGroupE, {{{0, 1}, {3, 0}, {1, 2}, {2, 0}, {1, 1}, {0, 0}}});
     const std::array<core::TeamId, 4> shuffled{UKR, SVK, BEL, ROU};
-    REQUIRE(rankGroup(shuffled, matches, teams) ==
-            std::array<core::TeamId, 4>{ROU, BEL, SVK, UKR});
+    REQUIRE(rankGroup(shuffled, matches, teams) == std::array<core::TeamId, 4>{ROU, BEL, SVK, UKR});
 }
