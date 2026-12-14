@@ -48,7 +48,7 @@ TEST_CASE("Group schedule covers every pair once in UEFA matchday pattern",
     }
 }
 
-TEST_CASE("Match numbers are 1–36 ascending and matchdays follow timeline cutoffs",
+TEST_CASE("Match numbers are 1-36 ascending and matchdays follow timeline cutoffs",
           "[tournament][format]") {
     for (int i = 0; i < 36; ++i) {
         const auto& f = tournament::kGroupFixtures[static_cast<std::size_t>(i)];

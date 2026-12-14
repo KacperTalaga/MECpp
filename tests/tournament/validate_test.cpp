@@ -211,7 +211,7 @@ TEST_CASE("Complete scenario is valid and fully determines the run", "[tournamen
     REQUIRE(outcome.matches[50].teamA == ESP);  // normalised to W49–W50
 }
 
-TEST_CASE("Match number outside 1–51 is rejected", "[tournament][validate]") {
+TEST_CASE("Match number outside 1-51 is rejected", "[tournament][validate]") {
     const Fixture f;
     core::FixedResults fixed;
     fixed.byMatchNumber[52] = result(51, ESP, ENG, 2, 1);
