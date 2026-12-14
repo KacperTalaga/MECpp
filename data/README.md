@@ -2,7 +2,9 @@
 
 ## `teams_euro2024.csv` — drużyny Euro 2024
 
-> **TODO(osoba-a):** plik trzeba uzupełnić ręcznie (AGENTS.md §7: agent nie wymyśla danych ELO).
+Kolejność i pozycje w grupach (A1…F4) według losowania UEFA EURO 2024.
+
+**Jak wyliczono `elo`:** tabela turnieju na eloratings.net (zakładka „Final Ratings”, stan z 14.07.2024) podaje ranking po turnieju (`Rating`) i jego zmianę w trakcie turnieju (`Change → Rating`). Ranking startowy = `Rating − Change`. Zmiany wszystkich 24 drużyn sumują się do 0, co potwierdza, że obejmują wyłącznie mecze Euro 2024. Do sprawdzenia: zakładka „Starting Ratings” na tej samej stronie powinna dać te same liczby.
 
 Format: `code,name,group,position,elo,host,volatility,penalty_skill` (nagłówek dokładnie taki).
 
