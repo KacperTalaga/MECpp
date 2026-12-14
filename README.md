@@ -8,7 +8,6 @@ W skrócie: program bierze 24 drużyny z Euro 2024 (z ich rankingiem ELO), rozgr
 (grupy → 1/8 → … → finał, z dogrywkami i karnymi), a potem robi to **100 000 razy** i liczy, kto ile razy
 wyszedł z grupy, doszedł do finału i zgarnął puchar. **100 000 turniejów (5,1 mln meczów) liczy się w ok. 0,2 s** na 8 wątkach.
 
-> **TL;DR dla prowadzącego** — trzy komendy i jesteśmy w domu:
 > ```bash
 > cmake --preset release && cmake --build --preset release
 > build/release/app/eurosim --teams data/teams_euro2024.csv --runs 100000 --seed 1
