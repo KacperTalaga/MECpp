@@ -16,7 +16,7 @@
 - Niezmiennik `TeamId`: `teams[g * 4 + p - 1]` to drużyna z grupy `g` (0–5) i pozycji losowania `p` (1–4).
 - Tie-breakery (spec 6.4): (a) pkt h2h, (b) różnica bramek h2h, (c) bramki h2h, (d) ponownie (a)–(c) tylko dla nadal równych, (e) różnica bramek ogółem, (f) bramki ogółem, (g) karne — pomijamy, (h) fair play — pomijamy, (i) wyższe ELO przed turniejem (`Team::elo`), potem kod drużyny alfabetycznie. **Bez losowania.**
 - Ranking 3. miejsc: punkty, różnica bramek, bramki zdobyte, zwycięstwa, ELO, kod.
-- Drabinka (spec 6.5): 37: 1A–2C, 38: 2A–2B, 39: 1B–3A/D/E/F, 40: 1C–3D/E/F, 41: 1F–3A/B/C, 42: 2D–2E, 43: 1E–3A/B/C/D, 44: 1D–2F; QF 45: W39–W37, 46: W41–W42, 47: W40–W38, 48: W43–W44; SF 49: W45–W46, 50: W47–W48; F 51: W49–W50.
+- Drabinka (spec 6.5): 37: 1A–2C, 38: 2A–2B, 39: 1B–3A/D/E/F, 40: 1C–3D/E/F, 41: 1F–3A/B/C, 42: 2D–2E, 43: 1E–3A/B/C/D, 44: 1D–2F; QF 45: W39–W37, 46: W41–W42, 47: W43–W44, 48: W40–W38 (zweryfikowane z oficjalnym terminarzem w B1); SF 49: W45–W46, 50: W47–W48; F 51: W49–W50.
 - Tabele regulaminowe (terminarz 1–36, 15 kombinacji 3. miejsc) **przepisuje człowiek z dokumentów UEFA** ze źródłem w komentarzu — agent ich nie zgaduje.
 - Obiekt `Euro24Tournament` jest współdzielony przez wątki: metody `const`, zero stanu mutowalnego.
 
@@ -136,7 +136,7 @@ TEST_CASE("2024 third-place combination CDEF matches reality", "[tournament][for
 TEST_CASE("Knockout tree matches the spec", "[tournament][format]") {
     REQUIRE(tournament::kQuarterFinals[0].matchNumber == 45);
     REQUIRE(tournament::kQuarterFinals[0].winnerOfA == 39); REQUIRE(tournament::kQuarterFinals[0].winnerOfB == 37);
-    REQUIRE(tournament::kQuarterFinals[2].winnerOfA == 40); REQUIRE(tournament::kQuarterFinals[2].winnerOfB == 38);
+    REQUIRE(tournament::kQuarterFinals[2].winnerOfA == 43); REQUIRE(tournament::kQuarterFinals[2].winnerOfB == 44);   // official: 47 = W43–W44
     REQUIRE(tournament::kFinal.winnerOfA == 49); REQUIRE(tournament::kFinal.winnerOfB == 50);
 }
 ```

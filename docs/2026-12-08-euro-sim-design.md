@@ -328,9 +328,9 @@ Drabinka 1/8 Euro 2024 (numery meczów zgodne z UEFA):
 | 43 | 1E – 3. z A/B/C/D |
 | 44 | 1D – 2F |
 
-Ćwierćfinały: W39–W37, W41–W42, W40–W38, W43–W44. Półfinały: W45–W46, W47–W48. Finał: W49–W50.
+Ćwierćfinały: 45: W39–W37, 46: W41–W42, 47: W43–W44, 48: W40–W38. Półfinały: W45–W46, W47–W48. Finał: W49–W50.
 
-> **Do weryfikacji przez Osobę B:** dokładne numery meczów i pary ćwierćfinałów trzeba sprawdzić z oficjalnym terminarzem UEFA. W rzeczywistym turnieju z 2024 r. grały ze sobą Hiszpania–Niemcy, Portugalia–Francja, Anglia–Szwajcaria i Holandia–Turcja, więc test integracyjny (sekcja 8) i tak wykryje pomyłkę.
+> **Zweryfikowane przez Osobę B (B1)** z oficjalnym terminarzem UEFA EURO 2024: pierwsza wersja tego dokumentu miała zamienione mecze 47 i 48. W 2024 r. mecz 47 to Holandia–Turcja (W43–W44), a mecz 48 to Anglia–Szwajcaria (W40–W38). Numeracja meczów grupowych idzie kolejkami (1–12, 13–24, 25–36), ale w obrębie kolejki nie jest ściśle chronologiczna.
 
 **Przydział trzecich miejsc** (które 3. miejsce gra z 1B, 1C, 1E, 1F) zależy od tego, z których 4 grup pochodzą drużyny z trzecich miejsc. Jest to **tabela 15 kombinacji z załącznika regulaminu UEFA EURO 2024**. Osoba B przepisuje ją do stałej tablicy i pokrywa testem: przypadek z 2024 r. (awansowały 3. miejsca z grup C, D, E, F) musi dać 1B–3F, 1C–3E, 1E–3D, 1F–3C.
 
