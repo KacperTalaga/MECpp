@@ -1,5 +1,6 @@
 #include "eurosim/tournament/euro24_tournament.hpp"
 
+#include "eurosim/core/input_error.hpp"
 #include "eurosim/core/types.hpp"
 #include "eurosim/tournament/bracket.hpp"
 #include "eurosim/tournament/euro24_format.hpp"
@@ -11,7 +12,10 @@
 #include <cassert>
 #include <cstddef>
 #include <map>
+#include <optional>
+#include <set>
 #include <span>
+#include <string>
 #include <utility>
 
 namespace eurosim::tournament {
@@ -23,6 +27,7 @@ using Standings = std::array<GroupTable, core::kGroupCount>;
 using GroupMatches = std::array<std::vector<core::MatchResult>, core::kGroupCount>;
 
 inline constexpr std::size_t kThirdPlace = 2;
+inline constexpr const char* kResultsSource = "results";
 
 std::size_t index(int value) {
     return static_cast<std::size_t>(value);
@@ -75,6 +80,47 @@ std::array<core::TeamId, 4> qualifiedThirds(const Standings& standings, const Gr
         thirdRows[index(g)] = computeRow(standings[index(g)][kThirdPlace], matches[index(g)], all);
     }
     return rankThirds(thirdRows, teams);
+}
+
+[[noreturn]] void reject(int matchNumber, const std::string& problem) {
+    throw core::InputError(kResultsSource, 0,
+                           "match " + std::to_string(matchNumber) + ": " + problem);
+}
+
+/// Groups whose final tables decide the pairing of round-of-16 match `r16`.
+std::set<int> groupsDeciding(const RoundOf16Match& r16) {
+    if (r16.b.kind == SlotKind::ThirdPlace) {
+        // Which thirds qualify depends on every group.
+        std::set<int> all;
+        for (int g = 0; g < core::kGroupCount; ++g) {
+            all.insert(g);
+        }
+        return all;
+    }
+    return {r16.a.group, r16.b.group};
+}
+
+/// Group winner or runner-up filling `slot`. Precondition (assert): not a third-place slot.
+core::TeamId slotTeam(const Standings& standings, const Slot& slot) {
+    assert(slot.kind != SlotKind::ThirdPlace);
+    return standings[index(slot.group)][slot.kind == SlotKind::Winner ? 0 : 1];
+}
+
+std::optional<FeederMatch> feederOf(int matchNumber) {
+    for (const FeederMatch& m : kQuarterFinals) {
+        if (m.matchNumber == matchNumber) {
+            return m;
+        }
+    }
+    for (const FeederMatch& m : kSemiFinals) {
+        if (m.matchNumber == matchNumber) {
+            return m;
+        }
+    }
+    if (kFinal.matchNumber == matchNumber) {
+        return kFinal;
+    }
+    return std::nullopt;
 }
 
 }  // namespace
@@ -159,8 +205,109 @@ core::TournamentOutcome Euro24Tournament::run(const core::FixedResults& fixed,
     return outcome;
 }
 
-void Euro24Tournament::validate(const core::FixedResults& /*fixed*/) const {
-    // TODO(osoba-b): Task B6 — check fixed results against the schedule and the bracket.
+void Euro24Tournament::validate(const core::FixedResults& fixed) const {
+    // Fixed group results normalised to the fixture orientation, by group.
+    GroupMatches groupMatches;
+    std::array<int, core::kGroupCount> fixedInGroup{};
+    std::map<int, core::TeamId> winners;
+    std::optional<Standings> standings;
+    std::optional<std::array<core::TeamId, 4>> thirds;
+
+    // std::map iterates in ascending match number, so every match that decides a knockout
+    // pairing has already been checked when the knockout match is reached.
+    for (const auto& [matchNumber, result] : fixed.byMatchNumber) {
+        if (matchNumber < 1 || matchNumber > core::kMatchCount) {
+            reject(matchNumber, "match number must be between 1 and 51");
+        }
+        if (result.matchNumber != matchNumber) {
+            reject(matchNumber, "result is stored under a different match number");
+        }
+        if (static_cast<std::size_t>(result.teamA) >= teams_.size() ||
+            static_cast<std::size_t>(result.teamB) >= teams_.size() ||
+            result.teamA == result.teamB) {
+            reject(matchNumber, "invalid teams");
+        }
+        if (result.goalsA < 0 || result.goalsB < 0) {
+            reject(matchNumber, "goals cannot be negative");
+        }
+        const std::string pair = teams_[result.teamA].code + "-" + teams_[result.teamB].code;
+
+        if (matchNumber <= core::kGroupMatchCount) {
+            const GroupFixture& f = kGroupFixtures[index(matchNumber - 1)];
+            const core::TeamId teamA = teamAt(f.group, f.positionA);
+            const core::TeamId teamB = teamAt(f.group, f.positionB);
+            if (!samePair(result, teamA, teamB)) {
+                reject(matchNumber, pair + " is not scheduled; expected " + teams_[teamA].code +
+                                        "-" + teams_[teamB].code);
+            }
+            if (result.extraTime || result.penalties) {
+                reject(matchNumber, "group matches have no extra time or penalties");
+            }
+            groupMatches[index(f.group)].push_back(
+                normalised(result, core::Stage::Group, teamA, teamB));
+            ++fixedInGroup[index(f.group)];
+            continue;
+        }
+
+        // Knockout match: it must have a winner.
+        if (result.isDraw() &&
+            (!result.penalties || result.penalties->goalsA == result.penalties->goalsB)) {
+            reject(matchNumber, "a drawn knockout match needs a decisive penalty shoot-out");
+        }
+        if (result.penalties && !result.isDraw()) {
+            reject(matchNumber, "penalties are only possible after a draw");
+        }
+        if (result.penalties && !result.extraTime) {
+            reject(matchNumber, "penalties are only possible after extra time");
+        }
+
+        Fixture expected{};
+        if (const auto feeder = feederOf(matchNumber)) {
+            for (const int dependency : {feeder->winnerOfA, feeder->winnerOfB}) {
+                if (!winners.contains(dependency)) {
+                    reject(matchNumber, "its pairing depends on match " +
+                                            std::to_string(dependency) + ", which is not fixed");
+                }
+            }
+            expected = feederFixture(*feeder, winners);
+        } else {
+            const auto r16 =
+                std::ranges::find(kRoundOf16, matchNumber, &RoundOf16Match::matchNumber);
+            assert(r16 != kRoundOf16.end());
+            for (const int g : groupsDeciding(*r16)) {
+                if (fixedInGroup[index(g)] != core::kTeamsPerGroup + 2) {
+                    reject(matchNumber,
+                           std::string("its pairing depends on all matches of group ") +
+                               core::groupLetter(g) + ", which are not all fixed");
+                }
+            }
+            // Groups that are not fully fixed cannot change this pairing (checked above),
+            // so ranking them from the partial results is harmless.
+            if (!standings) {
+                standings = rankGroups(groupMatches, teams_);
+            }
+            if (r16->b.kind == SlotKind::ThirdPlace) {
+                // All groups are fixed here, so the whole round of 16 is known.
+                if (!thirds) {
+                    thirds = qualifiedThirds(*standings, groupMatches, teams_);
+                }
+                const auto fixtures = roundOf16Fixtures(*standings, *thirds, teams_);
+                expected = fixtures[index(matchNumber - kRoundOf16.front().matchNumber)];
+            } else {
+                expected = Fixture{.matchNumber = matchNumber,
+                                   .stage = core::Stage::RoundOf16,
+                                   .teamA = slotTeam(*standings, r16->a),
+                                   .teamB = slotTeam(*standings, r16->b)};
+            }
+        }
+
+        if (!samePair(result, expected.teamA, expected.teamB)) {
+            reject(matchNumber, pair + " does not match the bracket; expected " +
+                                    teams_[expected.teamA].code + "-" +
+                                    teams_[expected.teamB].code);
+        }
+        winners[matchNumber] = result.winner();
+    }
 }
 
 }  // namespace eurosim::tournament
