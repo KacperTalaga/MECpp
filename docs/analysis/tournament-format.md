@@ -47,6 +47,7 @@ flowchart LR
 ```
 
 Numery meczów 1–36 (kolejność dni i grup) — stała tabela w `euro24_format.cpp`, przepisana z oficjalnego terminarza.
+Numeracja idzie kolejkami (1–12, 13–24, 25–36), ale w obrębie kolejki **nie jest ściśle chronologiczna** (np. mecz 5 to SRB–ENG, mecz 7 to POL–NED, choć POL–NED grano wcześniej). Oś czasu korzysta tylko z granic kolejek, więc to jej nie dotyczy.
 
 ## 4. Trzecie miejsca
 
@@ -125,3 +126,20 @@ flowchart BT
 ```
 
 Ustalony wynik meczu `k` jest dozwolony tylko, gdy ustalone są **wszystkie** mecze leżące poniżej `k` w tym grafie.
+
+## 7. Tie-breakery w grupie — jak są zaimplementowane
+
+Kod: `tournament/standings.cpp` (`rankGroup`). Przy równej liczbie punktów (regulamin UEFA EURO 2024, art. 18):
+
+1. (a)–(c) punkty, różnica bramek i bramki zdobyte **w meczach między zainteresowanymi drużynami** (mini-tabela całej grupy remisujących, nie porównania parami);
+2. (d) jeśli część drużyn nadal jest równa — kroki (a)–(c) **ponownie, tylko dla nich** (rekurencja);
+3. (e)–(f) różnica bramek i bramki zdobyte we wszystkich meczach grupy;
+4. (g) karne między dwiema drużynami w ostatniej kolejce — **pomijamy**;
+5. (h) fair play — **pomijamy**;
+6. (i) ranking eliminacji zastępujemy **wyższym ELO przed turniejem**, potem **kodem drużyny alfabetycznie**.
+
+Brak losowania: w pełni ustalona grupa zawsze daje tę samą tabelę, dzięki czemu `validate()` może wyliczyć obsadę 1/8.
+
+**Znany skutek uproszczenia:** w grupie C w 2024 r. Dania wyprzedziła Słowenię dzięki punktom fair play. U nas wyprzedza ją dzięki wyższemu ELO — wynik ten sam, powód inny (test „EURO 2024 group C” mówi to wprost).
+
+Ranking trzecich miejsc (`third_place.cpp`): punkty → różnica bramek → bramki → zwycięstwa → ELO → kod (fair play pominięte).
