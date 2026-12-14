@@ -1,0 +1,605 @@
+{
+  "finals": [
+    {
+      "probability": 1.0,
+      "teamA": "ESP",
+      "teamB": "ENG"
+    }
+  ],
+  "metadata": {
+    "dynamicElo": true,
+    "model": "poisson",
+    "runs": 100000,
+    "seed": 1,
+    "threads": 8,
+    "version": "0.1.0"
+  },
+  "roundOf16Opponents": {
+    "ALB": [],
+    "AUT": [
+      {
+        "opponent": "TUR",
+        "probability": 1.0
+      }
+    ],
+    "BEL": [
+      {
+        "opponent": "FRA",
+        "probability": 1.0
+      }
+    ],
+    "CRO": [],
+    "CZE": [],
+    "DEN": [
+      {
+        "opponent": "GER",
+        "probability": 1.0
+      }
+    ],
+    "ENG": [
+      {
+        "opponent": "SVK",
+        "probability": 1.0
+      }
+    ],
+    "ESP": [
+      {
+        "opponent": "GEO",
+        "probability": 1.0
+      }
+    ],
+    "FRA": [
+      {
+        "opponent": "BEL",
+        "probability": 1.0
+      }
+    ],
+    "GEO": [
+      {
+        "opponent": "ESP",
+        "probability": 1.0
+      }
+    ],
+    "GER": [
+      {
+        "opponent": "DEN",
+        "probability": 1.0
+      }
+    ],
+    "HUN": [],
+    "ITA": [
+      {
+        "opponent": "SUI",
+        "probability": 1.0
+      }
+    ],
+    "NED": [
+      {
+        "opponent": "ROU",
+        "probability": 1.0
+      }
+    ],
+    "POL": [],
+    "POR": [
+      {
+        "opponent": "SVN",
+        "probability": 1.0
+      }
+    ],
+    "ROU": [
+      {
+        "opponent": "NED",
+        "probability": 1.0
+      }
+    ],
+    "SCO": [],
+    "SRB": [],
+    "SUI": [
+      {
+        "opponent": "ITA",
+        "probability": 1.0
+      }
+    ],
+    "SVK": [
+      {
+        "opponent": "ENG",
+        "probability": 1.0
+      }
+    ],
+    "SVN": [
+      {
+        "opponent": "POR",
+        "probability": 1.0
+      }
+    ],
+    "TUR": [
+      {
+        "opponent": "AUT",
+        "probability": 1.0
+      }
+    ],
+    "UKR": []
+  },
+  "teams": [
+    {
+      "advancedAsThird": 0.0,
+      "code": "GER",
+      "elo": 1919.0,
+      "group": "A",
+      "groupPositions": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Germany",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 1.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "SCO",
+      "elo": 1769.0,
+      "group": "A",
+      "groupPositions": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Scotland",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 0.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "HUN",
+      "elo": 1831.0,
+      "group": "A",
+      "groupPositions": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "name": "Hungary",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 0.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "SUI",
+      "elo": 1804.0,
+      "group": "A",
+      "groupPositions": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "name": "Switzerland",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 1.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "ESP",
+      "elo": 2020.0,
+      "group": "B",
+      "groupPositions": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Spain",
+      "stages": {
+        "champion": 1.0,
+        "final": 1.0,
+        "qf": 1.0,
+        "r16": 1.0,
+        "sf": 1.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "CRO",
+      "elo": 1968.0,
+      "group": "B",
+      "groupPositions": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "name": "Croatia",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 0.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "ITA",
+      "elo": 1949.0,
+      "group": "B",
+      "groupPositions": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "name": "Italy",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "ALB",
+      "elo": 1623.0,
+      "group": "B",
+      "groupPositions": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Albania",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 0.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 1.0,
+      "code": "SVN",
+      "elo": 1733.0,
+      "group": "C",
+      "groupPositions": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "name": "Slovenia",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "DEN",
+      "elo": 1834.0,
+      "group": "C",
+      "groupPositions": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "name": "Denmark",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "SRB",
+      "elo": 1800.0,
+      "group": "C",
+      "groupPositions": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Serbia",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 0.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "ENG",
+      "elo": 1980.0,
+      "group": "C",
+      "groupPositions": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "England",
+      "stages": {
+        "champion": 0.0,
+        "final": 1.0,
+        "qf": 1.0,
+        "r16": 1.0,
+        "sf": 1.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "POL",
+      "elo": 1745.0,
+      "group": "D",
+      "groupPositions": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Poland",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 0.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 1.0,
+      "code": "NED",
+      "elo": 1973.0,
+      "group": "D",
+      "groupPositions": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "name": "Netherlands",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 1.0,
+        "r16": 1.0,
+        "sf": 1.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "AUT",
+      "elo": 1863.0,
+      "group": "D",
+      "groupPositions": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Austria",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "FRA",
+      "elo": 2076.0,
+      "group": "D",
+      "groupPositions": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "name": "France",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 1.0,
+        "r16": 1.0,
+        "sf": 1.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "BEL",
+      "elo": 1988.0,
+      "group": "E",
+      "groupPositions": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "name": "Belgium",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 1.0,
+      "code": "SVK",
+      "elo": 1670.0,
+      "group": "E",
+      "groupPositions": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "name": "Slovakia",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "ROU",
+      "elo": 1647.0,
+      "group": "E",
+      "groupPositions": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Romania",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "UKR",
+      "elo": 1853.0,
+      "group": "E",
+      "groupPositions": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Ukraine",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 0.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "TUR",
+      "elo": 1749.0,
+      "group": "F",
+      "groupPositions": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "name": "Turkey",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 1.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 1.0,
+      "code": "GEO",
+      "elo": 1665.0,
+      "group": "F",
+      "groupPositions": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "name": "Georgia",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "POR",
+      "elo": 2002.0,
+      "group": "F",
+      "groupPositions": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Portugal",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 1.0,
+        "r16": 1.0,
+        "sf": 0.0
+      }
+    },
+    {
+      "advancedAsThird": 0.0,
+      "code": "CZE",
+      "elo": 1776.0,
+      "group": "F",
+      "groupPositions": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Czechia",
+      "stages": {
+        "champion": 0.0,
+        "final": 0.0,
+        "qf": 0.0,
+        "r16": 0.0,
+        "sf": 0.0
+      }
+    }
+  ]
+}

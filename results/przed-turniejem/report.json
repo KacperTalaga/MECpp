@@ -1,0 +1,3395 @@
+{
+  "finals": [
+    {
+      "probability": 0.04964,
+      "teamA": "FRA",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.04928,
+      "teamA": "GER",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.0481,
+      "teamA": "ESP",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.04064,
+      "teamA": "NED",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.02758,
+      "teamA": "CRO",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.02609,
+      "teamA": "GER",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.02445,
+      "teamA": "ESP",
+      "teamB": "CRO"
+    },
+    {
+      "probability": 0.02437,
+      "teamA": "BEL",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.02407,
+      "teamA": "GER",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.02349,
+      "teamA": "ESP",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.02347,
+      "teamA": "ESP",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.02345,
+      "teamA": "ENG",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.0231,
+      "teamA": "ITA",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.02052,
+      "teamA": "FRA",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.02014,
+      "teamA": "GER",
+      "teamB": "ESP"
+    },
+    {
+      "probability": 0.01981,
+      "teamA": "ESP",
+      "teamB": "ITA"
+    },
+    {
+      "probability": 0.01979,
+      "teamA": "ENG",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.01826,
+      "teamA": "ESP",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.0176,
+      "teamA": "GER",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.0169,
+      "teamA": "ESP",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.01681,
+      "teamA": "NED",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.01482,
+      "teamA": "GER",
+      "teamB": "CRO"
+    },
+    {
+      "probability": 0.014,
+      "teamA": "CRO",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.01364,
+      "teamA": "CRO",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.01303,
+      "teamA": "CRO",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.01256,
+      "teamA": "GER",
+      "teamB": "ITA"
+    },
+    {
+      "probability": 0.012,
+      "teamA": "ENG",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.01162,
+      "teamA": "NED",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.01154,
+      "teamA": "CRO",
+      "teamB": "ITA"
+    },
+    {
+      "probability": 0.01129,
+      "teamA": "CRO",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.0112,
+      "teamA": "ITA",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.01104,
+      "teamA": "ITA",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.011,
+      "teamA": "ITA",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.01099,
+      "teamA": "AUT",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.0104,
+      "teamA": "GER",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00943,
+      "teamA": "ITA",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.00807,
+      "teamA": "ENG",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00791,
+      "teamA": "FRA",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00623,
+      "teamA": "HUN",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.00591,
+      "teamA": "DEN",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.00575,
+      "teamA": "BEL",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00557,
+      "teamA": "GER",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00549,
+      "teamA": "ESP",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00538,
+      "teamA": "GER",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00535,
+      "teamA": "ESP",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00511,
+      "teamA": "GER",
+      "teamB": "HUN"
+    },
+    {
+      "probability": 0.00503,
+      "teamA": "AUT",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00472,
+      "teamA": "UKR",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00457,
+      "teamA": "ESP",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 0.00446,
+      "teamA": "SUI",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.00423,
+      "teamA": "DEN",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00407,
+      "teamA": "GER",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 0.00403,
+      "teamA": "AUT",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00397,
+      "teamA": "ENG",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.0039,
+      "teamA": "DEN",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.00385,
+      "teamA": "SRB",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.00376,
+      "teamA": "NED",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00365,
+      "teamA": "ENG",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00342,
+      "teamA": "HUN",
+      "teamB": "ESP"
+    },
+    {
+      "probability": 0.00342,
+      "teamA": "CRO",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00319,
+      "teamA": "GER",
+      "teamB": "SUI"
+    },
+    {
+      "probability": 0.00319,
+      "teamA": "NED",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00317,
+      "teamA": "CRO",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00313,
+      "teamA": "HUN",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.00308,
+      "teamA": "ESP",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 0.00302,
+      "teamA": "ITA",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00282,
+      "teamA": "ITA",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.0028,
+      "teamA": "DEN",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.00279,
+      "teamA": "FRA",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00269,
+      "teamA": "HUN",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00267,
+      "teamA": "HUN",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00267,
+      "teamA": "CRO",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 0.00267,
+      "teamA": "DEN",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00257,
+      "teamA": "GER",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 0.00253,
+      "teamA": "HUN",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.00251,
+      "teamA": "POR",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00239,
+      "teamA": "SRB",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.0023,
+      "teamA": "SCO",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.00227,
+      "teamA": "HUN",
+      "teamB": "CRO"
+    },
+    {
+      "probability": 0.00219,
+      "teamA": "SUI",
+      "teamB": "ESP"
+    },
+    {
+      "probability": 0.00218,
+      "teamA": "SRB",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00215,
+      "teamA": "SUI",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00213,
+      "teamA": "ITA",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 0.00207,
+      "teamA": "SUI",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00197,
+      "teamA": "ESP",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00194,
+      "teamA": "POL",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.00193,
+      "teamA": "SUI",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.00188,
+      "teamA": "HUN",
+      "teamB": "ITA"
+    },
+    {
+      "probability": 0.00185,
+      "teamA": "GER",
+      "teamB": "SCO"
+    },
+    {
+      "probability": 0.00183,
+      "teamA": "SRB",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.00182,
+      "teamA": "SRB",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00179,
+      "teamA": "GER",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00175,
+      "teamA": "SUI",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.00174,
+      "teamA": "SCO",
+      "teamB": "ESP"
+    },
+    {
+      "probability": 0.00171,
+      "teamA": "CRO",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 0.00171,
+      "teamA": "FRA",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00159,
+      "teamA": "SUI",
+      "teamB": "CRO"
+    },
+    {
+      "probability": 0.00158,
+      "teamA": "BEL",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00151,
+      "teamA": "TUR",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00142,
+      "teamA": "SVN",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.00139,
+      "teamA": "ITA",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 0.00136,
+      "teamA": "SCO",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.00135,
+      "teamA": "ENG",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00129,
+      "teamA": "ESP",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00126,
+      "teamA": "SUI",
+      "teamB": "ITA"
+    },
+    {
+      "probability": 0.00124,
+      "teamA": "SCO",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00117,
+      "teamA": "NED",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00114,
+      "teamA": "SCO",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00112,
+      "teamA": "CRO",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.0011,
+      "teamA": "GER",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00109,
+      "teamA": "GER",
+      "teamB": "SVN"
+    },
+    {
+      "probability": 0.00106,
+      "teamA": "SVN",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 0.00103,
+      "teamA": "ITA",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00101,
+      "teamA": "SCO",
+      "teamB": "CRO"
+    },
+    {
+      "probability": 0.00098,
+      "teamA": "ESP",
+      "teamB": "SVN"
+    },
+    {
+      "probability": 0.00098,
+      "teamA": "ESP",
+      "teamB": "POL"
+    },
+    {
+      "probability": 0.00092,
+      "teamA": "BEL",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00089,
+      "teamA": "SVN",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00089,
+      "teamA": "ENG",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00085,
+      "teamA": "DEN",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00083,
+      "teamA": "GER",
+      "teamB": "POL"
+    },
+    {
+      "probability": 0.00081,
+      "teamA": "AUT",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00078,
+      "teamA": "ENG",
+      "teamB": "POL"
+    },
+    {
+      "probability": 0.00077,
+      "teamA": "SCO",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.00077,
+      "teamA": "SVN",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00076,
+      "teamA": "SCO",
+      "teamB": "ITA"
+    },
+    {
+      "probability": 0.00076,
+      "teamA": "POL",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 0.00076,
+      "teamA": "POL",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00075,
+      "teamA": "HUN",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00075,
+      "teamA": "DEN",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00073,
+      "teamA": "CRO",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.0007,
+      "teamA": "FRA",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 0.00067,
+      "teamA": "HUN",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00066,
+      "teamA": "CRO",
+      "teamB": "SVN"
+    },
+    {
+      "probability": 0.00065,
+      "teamA": "SUI",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00064,
+      "teamA": "HUN",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 0.0006,
+      "teamA": "NED",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00058,
+      "teamA": "SVN",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.00058,
+      "teamA": "SRB",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00058,
+      "teamA": "POL",
+      "teamB": "NED"
+    },
+    {
+      "probability": 0.00057,
+      "teamA": "CRO",
+      "teamB": "POL"
+    },
+    {
+      "probability": 0.00056,
+      "teamA": "ITA",
+      "teamB": "SVN"
+    },
+    {
+      "probability": 0.00055,
+      "teamA": "SUI",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00055,
+      "teamA": "ITA",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00055,
+      "teamA": "SRB",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00053,
+      "teamA": "FRA",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 0.00044,
+      "teamA": "ITA",
+      "teamB": "POL"
+    },
+    {
+      "probability": 0.00039,
+      "teamA": "GER",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 0.00039,
+      "teamA": "ESP",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 0.00039,
+      "teamA": "BEL",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 0.00038,
+      "teamA": "SUI",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 0.00037,
+      "teamA": "ESP",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 0.00037,
+      "teamA": "AUT",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00037,
+      "teamA": "FRA",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 0.00036,
+      "teamA": "GEO",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00035,
+      "teamA": "HUN",
+      "teamB": "SUI"
+    },
+    {
+      "probability": 0.00035,
+      "teamA": "DEN",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 0.0003,
+      "teamA": "HUN",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 0.0003,
+      "teamA": "UKR",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00029,
+      "teamA": "SCO",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00029,
+      "teamA": "ENG",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 0.00028,
+      "teamA": "GER",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 0.00028,
+      "teamA": "SVK",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00027,
+      "teamA": "SCO",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 0.00027,
+      "teamA": "SCO",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00027,
+      "teamA": "HUN",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00027,
+      "teamA": "CRO",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 0.00025,
+      "teamA": "SVN",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00025,
+      "teamA": "ENG",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 0.00023,
+      "teamA": "CRO",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 0.00023,
+      "teamA": "ITA",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 0.00023,
+      "teamA": "DEN",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00023,
+      "teamA": "UKR",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00022,
+      "teamA": "ROU",
+      "teamB": "POR"
+    },
+    {
+      "probability": 0.00021,
+      "teamA": "SUI",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00021,
+      "teamA": "NED",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 0.0002,
+      "teamA": "AUT",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.0002,
+      "teamA": "BEL",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 0.00019,
+      "teamA": "SRB",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00019,
+      "teamA": "ENG",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 0.00018,
+      "teamA": "NED",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 0.00017,
+      "teamA": "GER",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 0.00017,
+      "teamA": "SCO",
+      "teamB": "HUN"
+    },
+    {
+      "probability": 0.00017,
+      "teamA": "ESP",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 0.00016,
+      "teamA": "DEN",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00016,
+      "teamA": "POL",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00016,
+      "teamA": "BEL",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 0.00015,
+      "teamA": "ESP",
+      "teamB": "ALB"
+    },
+    {
+      "probability": 0.00014,
+      "teamA": "HUN",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00014,
+      "teamA": "SUI",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 0.00014,
+      "teamA": "POL",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 0.00013,
+      "teamA": "SCO",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 0.00013,
+      "teamA": "DEN",
+      "teamB": "POL"
+    },
+    {
+      "probability": 0.00013,
+      "teamA": "SRB",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 0.00012,
+      "teamA": "SCO",
+      "teamB": "SUI"
+    },
+    {
+      "probability": 0.00012,
+      "teamA": "SCO",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 0.00012,
+      "teamA": "HUN",
+      "teamB": "POL"
+    },
+    {
+      "probability": 0.00012,
+      "teamA": "SVN",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 0.00011,
+      "teamA": "ALB",
+      "teamB": "FRA"
+    },
+    {
+      "probability": 0.0001,
+      "teamA": "CRO",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 0.0001,
+      "teamA": "TUR",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 9e-05,
+      "teamA": "SVN",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 9e-05,
+      "teamA": "NED",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 9e-05,
+      "teamA": "AUT",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 8e-05,
+      "teamA": "HUN",
+      "teamB": "SVN"
+    },
+    {
+      "probability": 8e-05,
+      "teamA": "ALB",
+      "teamB": "ENG"
+    },
+    {
+      "probability": 8e-05,
+      "teamA": "ALB",
+      "teamB": "BEL"
+    },
+    {
+      "probability": 8e-05,
+      "teamA": "POL",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 7e-05,
+      "teamA": "SCO",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 7e-05,
+      "teamA": "SUI",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 7e-05,
+      "teamA": "ALB",
+      "teamB": "POR"
+    },
+    {
+      "probability": 7e-05,
+      "teamA": "ROU",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 6e-05,
+      "teamA": "SCO",
+      "teamB": "SVN"
+    },
+    {
+      "probability": 6e-05,
+      "teamA": "CRO",
+      "teamB": "ALB"
+    },
+    {
+      "probability": 6e-05,
+      "teamA": "ITA",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 6e-05,
+      "teamA": "ITA",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 6e-05,
+      "teamA": "DEN",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 6e-05,
+      "teamA": "SRB",
+      "teamB": "POL"
+    },
+    {
+      "probability": 6e-05,
+      "teamA": "SRB",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 5e-05,
+      "teamA": "GER",
+      "teamB": "ALB"
+    },
+    {
+      "probability": 5e-05,
+      "teamA": "SUI",
+      "teamB": "SVN"
+    },
+    {
+      "probability": 5e-05,
+      "teamA": "SUI",
+      "teamB": "POL"
+    },
+    {
+      "probability": 5e-05,
+      "teamA": "SVN",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 5e-05,
+      "teamA": "POL",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 5e-05,
+      "teamA": "UKR",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "SCO",
+      "teamB": "POL"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "HUN",
+      "teamB": "ALB"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "HUN",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "SUI",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "ITA",
+      "teamB": "ALB"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "ALB",
+      "teamB": "NED"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "SRB",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "POL",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 4e-05,
+      "teamA": "ROU",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "SCO",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "HUN",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "ALB",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "SVN",
+      "teamB": "POL"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "SVN",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "SVN",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "DEN",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "DEN",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "AUT",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "SVK",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 3e-05,
+      "teamA": "GEO",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 2e-05,
+      "teamA": "HUN",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 2e-05,
+      "teamA": "SUI",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 2e-05,
+      "teamA": "SUI",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 2e-05,
+      "teamA": "ALB",
+      "teamB": "DEN"
+    },
+    {
+      "probability": 2e-05,
+      "teamA": "SRB",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 2e-05,
+      "teamA": "SVK",
+      "teamB": "UKR"
+    },
+    {
+      "probability": 2e-05,
+      "teamA": "SVK",
+      "teamB": "CZE"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "SCO",
+      "teamB": "SVK"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "SUI",
+      "teamB": "ALB"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "ALB",
+      "teamB": "SRB"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "ALB",
+      "teamB": "AUT"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "SVN",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "SVN",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "POL",
+      "teamB": "ROU"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "POL",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "AUT",
+      "teamB": "GEO"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "ROU",
+      "teamB": "TUR"
+    },
+    {
+      "probability": 1e-05,
+      "teamA": "TUR",
+      "teamB": "GEO"
+    }
+  ],
+  "metadata": {
+    "dynamicElo": true,
+    "model": "poisson",
+    "runs": 100000,
+    "seed": 1,
+    "threads": 8,
+    "version": "0.1.0"
+  },
+  "roundOf16Opponents": {
+    "ALB": [
+      {
+        "opponent": "POR",
+        "probability": 0.02198
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.02165
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.00885
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.00858
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.00829
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.00671
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.00654
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.0048
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.00432
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.00194
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.00176
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.00163
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.00035
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.00033
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.0003
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.00017
+      }
+    ],
+    "AUT": [
+      {
+        "opponent": "UKR",
+        "probability": 0.12493
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.09627
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.07711
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.04274
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.0362
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.03455
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.03064
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.02864
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.02609
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.0209
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.02043
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.01871
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.01804
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.01585
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.01147
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00035
+      }
+    ],
+    "BEL": [
+      {
+        "opponent": "NED",
+        "probability": 0.12065
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.10615
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.09627
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.09467
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.07946
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.0747
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.06492
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.06285
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.05365
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.04634
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.04539
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.0315
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.03134
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.02987
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.02165
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.01248
+      }
+    ],
+    "CRO": [
+      {
+        "opponent": "HUN",
+        "probability": 0.12491
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.10958
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.09467
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.09347
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.09199
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.08786
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.05239
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.04581
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.0445
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.03447
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.03061
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.0286
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.01871
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.0117
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.00942
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.0062
+      }
+    ],
+    "CZE": [
+      {
+        "opponent": "FRA",
+        "probability": 0.20215
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.09416
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.06788
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.0567
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.04581
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.0436
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.0362
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.03186
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.02742
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.01917
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.01052
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.00991
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.00979
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.00936
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.0048
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.00437
+      }
+    ],
+    "DEN": [
+      {
+        "opponent": "GER",
+        "probability": 0.19593
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.08907
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.06285
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.04844
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.03867
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.03758
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.03186
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.02947
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.02864
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.02632
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.02589
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.02208
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.02021
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.01844
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.01595
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.01052
+      }
+    ],
+    "ENG": [
+      {
+        "opponent": "GER",
+        "probability": 0.1563
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.07711
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.0715
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.06792
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.06788
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.06159
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.05862
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.05593
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.05271
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.05143
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.04634
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.04334
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.03829
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.02878
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.0273
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.02119
+      }
+    ],
+    "ESP": [
+      {
+        "opponent": "HUN",
+        "probability": 0.12667
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.11581
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.09843
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.08293
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.0747
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.07386
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.0567
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.05597
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.05315
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.04798
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.04074
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.03994
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.02609
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.01681
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.01431
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.0095
+      }
+    ],
+    "FRA": [
+      {
+        "opponent": "CZE",
+        "probability": 0.20215
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.17331
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.12863
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.11116
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.10023
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.07946
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.04479
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.03671
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.0273
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.01052
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.0095
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.00803
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.0062
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.00538
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.00432
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00017
+      }
+    ],
+    "GEO": [
+      {
+        "opponent": "FRA",
+        "probability": 0.10023
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.05143
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.04784
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.04074
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.03061
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.02649
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.01844
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.01804
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.01513
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.00954
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.00542
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.0034
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.00329
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.00323
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00176
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.00149
+      }
+    ],
+    "GER": [
+      {
+        "opponent": "DEN",
+        "probability": 0.19593
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.16935
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.1563
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.11582
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.08786
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.08293
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.08102
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.02087
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.01248
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00671
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.00456
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.00437
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.00317
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.00149
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.00065
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.00046
+      }
+    ],
+    "HUN": [
+      {
+        "opponent": "ESP",
+        "probability": 0.12667
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.12491
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.11844
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.04932
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.04844
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.04174
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.03829
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.0315
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.02822
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.01131
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.00991
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00885
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.00772
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.00329
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.00186
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.00142
+      }
+    ],
+    "ITA": [
+      {
+        "opponent": "HUN",
+        "probability": 0.11844
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.10742
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.10615
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.10242
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.08582
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.08102
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.05385
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.0436
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.04084
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.03066
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.02649
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.02459
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.01585
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.011
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.00914
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.00538
+      }
+    ],
+    "NED": [
+      {
+        "opponent": "UKR",
+        "probability": 0.18812
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.12065
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.09416
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.08293
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.06577
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.05271
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.05231
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.05228
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.04784
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.02021
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.01681
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.01531
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.0117
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.011
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.0083
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00033
+      }
+    ],
+    "POL": [
+      {
+        "opponent": "UKR",
+        "probability": 0.05349
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.04539
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.04334
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.01826
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.01595
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.01508
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.01431
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.01133
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.01052
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.00942
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.00914
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.00884
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.00666
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.00582
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.00542
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.0003
+      }
+    ],
+    "POR": [
+      {
+        "opponent": "FRA",
+        "probability": 0.11116
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.10242
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.09347
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.09129
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.08907
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.0777
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.07386
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.05862
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.05231
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.05106
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.04983
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.04932
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.02198
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.02087
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.02043
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.00582
+      }
+    ],
+    "ROU": [
+      {
+        "opponent": "ENG",
+        "probability": 0.06159
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.05228
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.03994
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.03671
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.03455
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.0286
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.02459
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.02208
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.01643
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.01508
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.00991
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00163
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.00156
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.00146
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.00142
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.00046
+      }
+    ],
+    "SCO": [
+      {
+        "opponent": "ESP",
+        "probability": 0.09843
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.09199
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.08582
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.04983
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.02987
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.02632
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.02209
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.02119
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.01503
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.01134
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.00979
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.00774
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00654
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.00323
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.00159
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.00146
+      }
+    ],
+    "SRB": [
+      {
+        "opponent": "GER",
+        "probability": 0.16935
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.09129
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.06492
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.04174
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.03408
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.03253
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.02742
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.024140000000000002
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.02209
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.0209
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.019
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.01643
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.01531
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.01513
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.01133
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.00803
+      }
+    ],
+    "SUI": [
+      {
+        "opponent": "ESP",
+        "probability": 0.11581
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.10958
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.10742
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.05106
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.03867
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.03253
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.03134
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.02878
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.0213
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.01208
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.00936
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00858
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.00781
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.0034
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.00178
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.00156
+      }
+    ],
+    "SVK": [
+      {
+        "opponent": "ENG",
+        "probability": 0.0715
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.06577
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.04798
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.04479
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.04274
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.03447
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.03066
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.02589
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.019
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.01826
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.01126
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00194
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.00186
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.00178
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.00159
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.00065
+      }
+    ],
+    "SVN": [
+      {
+        "opponent": "GER",
+        "probability": 0.11582
+      },
+      {
+        "opponent": "POR",
+        "probability": 0.0777
+      },
+      {
+        "opponent": "BEL",
+        "probability": 0.05365
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.02822
+      },
+      {
+        "opponent": "UKR",
+        "probability": 0.02524
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.0213
+      },
+      {
+        "opponent": "CZE",
+        "probability": 0.01917
+      },
+      {
+        "opponent": "TUR",
+        "probability": 0.01648
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.01503
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.01147
+      },
+      {
+        "opponent": "SVK",
+        "probability": 0.01126
+      },
+      {
+        "opponent": "ROU",
+        "probability": 0.00991
+      },
+      {
+        "opponent": "GEO",
+        "probability": 0.00954
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.0083
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.00666
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.00432
+      }
+    ],
+    "TUR": [
+      {
+        "opponent": "FRA",
+        "probability": 0.17331
+      },
+      {
+        "opponent": "NED",
+        "probability": 0.08293
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.06792
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.05597
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.0445
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.04084
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.03064
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.02947
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.024140000000000002
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.01648
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.00884
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.00781
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.00774
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.00772
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00432
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.00317
+      }
+    ],
+    "UKR": [
+      {
+        "opponent": "NED",
+        "probability": 0.18812
+      },
+      {
+        "opponent": "FRA",
+        "probability": 0.12863
+      },
+      {
+        "opponent": "AUT",
+        "probability": 0.12493
+      },
+      {
+        "opponent": "ENG",
+        "probability": 0.05593
+      },
+      {
+        "opponent": "ITA",
+        "probability": 0.05385
+      },
+      {
+        "opponent": "POL",
+        "probability": 0.05349
+      },
+      {
+        "opponent": "ESP",
+        "probability": 0.05315
+      },
+      {
+        "opponent": "CRO",
+        "probability": 0.05239
+      },
+      {
+        "opponent": "DEN",
+        "probability": 0.03758
+      },
+      {
+        "opponent": "SRB",
+        "probability": 0.03408
+      },
+      {
+        "opponent": "SVN",
+        "probability": 0.02524
+      },
+      {
+        "opponent": "SUI",
+        "probability": 0.01208
+      },
+      {
+        "opponent": "SCO",
+        "probability": 0.01134
+      },
+      {
+        "opponent": "HUN",
+        "probability": 0.01131
+      },
+      {
+        "opponent": "ALB",
+        "probability": 0.00829
+      },
+      {
+        "opponent": "GER",
+        "probability": 0.00456
+      }
+    ]
+  },
+  "teams": [
+    {
+      "advancedAsThird": 0.07932,
+      "code": "GER",
+      "elo": 1919.0,
+      "group": "A",
+      "groupPositions": [
+        0.6374,
+        0.22725,
+        0.09673,
+        0.03862
+      ],
+      "name": "Germany",
+      "stages": {
+        "champion": 0.11246,
+        "final": 0.2084,
+        "qf": 0.63651,
+        "r16": 0.94397,
+        "sf": 0.36228
+      }
+    },
+    {
+      "advancedAsThird": 0.18916,
+      "code": "SCO",
+      "elo": 1769.0,
+      "group": "A",
+      "groupPositions": [
+        0.08463,
+        0.20847,
+        0.30413,
+        0.40277
+      ],
+      "name": "Scotland",
+      "stages": {
+        "champion": 0.00461,
+        "final": 0.01375,
+        "qf": 0.14127,
+        "r16": 0.48226,
+        "sf": 0.0454
+      }
+    },
+    {
+      "advancedAsThird": 0.19475,
+      "code": "HUN",
+      "elo": 1831.0,
+      "group": "A",
+      "groupPositions": [
+        0.15669,
+        0.30045,
+        0.29535,
+        0.24751
+      ],
+      "name": "Hungary",
+      "stages": {
+        "champion": 0.01215,
+        "final": 0.03355,
+        "qf": 0.24001,
+        "r16": 0.65189,
+        "sf": 0.09252
+      }
+    },
+    {
+      "advancedAsThird": 0.19595,
+      "code": "SUI",
+      "elo": 1804.0,
+      "group": "A",
+      "groupPositions": [
+        0.12128,
+        0.26383,
+        0.30379,
+        0.3111
+      ],
+      "name": "Switzerland",
+      "stages": {
+        "champion": 0.00723,
+        "final": 0.02325,
+        "qf": 0.19624,
+        "r16": 0.58106,
+        "sf": 0.06983
+      }
+    },
+    {
+      "advancedAsThird": 0.18163,
+      "code": "ESP",
+      "elo": 2020.0,
+      "group": "B",
+      "groupPositions": [
+        0.44313,
+        0.30883,
+        0.21482,
+        0.03322
+      ],
+      "name": "Spain",
+      "stages": {
+        "champion": 0.12238,
+        "final": 0.22676,
+        "qf": 0.67592,
+        "r16": 0.93359,
+        "sf": 0.40286
+      }
+    },
+    {
+      "advancedAsThird": 0.25061,
+      "code": "CRO",
+      "elo": 1968.0,
+      "group": "B",
+      "groupPositions": [
+        0.29768,
+        0.3366,
+        0.30831,
+        0.05741
+      ],
+      "name": "Croatia",
+      "stages": {
+        "champion": 0.07115,
+        "final": 0.14993,
+        "qf": 0.56631,
+        "r16": 0.88489,
+        "sf": 0.30339
+      }
+    },
+    {
+      "advancedAsThird": 0.28486,
+      "code": "ITA",
+      "elo": 1949.0,
+      "group": "B",
+      "groupPositions": [
+        0.25198,
+        0.32583,
+        0.35595,
+        0.06624
+      ],
+      "name": "Italy",
+      "stages": {
+        "champion": 0.05804,
+        "final": 0.12591,
+        "qf": 0.52132,
+        "r16": 0.86267,
+        "sf": 0.26748
+      }
+    },
+    {
+      "advancedAsThird": 0.06225,
+      "code": "ALB",
+      "elo": 1623.0,
+      "group": "B",
+      "groupPositions": [
+        0.00721,
+        0.02874,
+        0.12092,
+        0.84313
+      ],
+      "name": "Albania",
+      "stages": {
+        "champion": 0.00016,
+        "final": 0.0008,
+        "qf": 0.01979,
+        "r16": 0.0982,
+        "sf": 0.00398
+      }
+    },
+    {
+      "advancedAsThird": 0.17837,
+      "code": "SVN",
+      "elo": 1733.0,
+      "group": "C",
+      "groupPositions": [
+        0.07533,
+        0.18037,
+        0.2869,
+        0.4574
+      ],
+      "name": "Slovenia",
+      "stages": {
+        "champion": 0.00241,
+        "final": 0.00882,
+        "qf": 0.11705,
+        "r16": 0.43407,
+        "sf": 0.03202
+      }
+    },
+    {
+      "advancedAsThird": 0.19461,
+      "code": "DEN",
+      "elo": 1834.0,
+      "group": "C",
+      "groupPositions": [
+        0.19795,
+        0.30936,
+        0.28299,
+        0.2097
+      ],
+      "name": "Denmark",
+      "stages": {
+        "champion": 0.01291,
+        "final": 0.03694,
+        "qf": 0.27901,
+        "r16": 0.70192,
+        "sf": 0.10383
+      }
+    },
+    {
+      "advancedAsThird": 0.20678,
+      "code": "SRB",
+      "elo": 1800.0,
+      "group": "C",
+      "groupPositions": [
+        0.1412,
+        0.26571,
+        0.31164,
+        0.28145
+      ],
+      "name": "Serbia",
+      "stages": {
+        "champion": 0.00794,
+        "final": 0.02342,
+        "qf": 0.21539,
+        "r16": 0.61369,
+        "sf": 0.07156
+      }
+    },
+    {
+      "advancedAsThird": 0.09615,
+      "code": "ENG",
+      "elo": 1980.0,
+      "group": "C",
+      "groupPositions": [
+        0.58552,
+        0.24456,
+        0.11847,
+        0.05145
+      ],
+      "name": "England",
+      "stages": {
+        "champion": 0.08096,
+        "final": 0.16277,
+        "qf": 0.61118,
+        "r16": 0.92623,
+        "sf": 0.33613
+      }
+    },
+    {
+      "advancedAsThird": 0.14132,
+      "code": "POL",
+      "elo": 1745.0,
+      "group": "D",
+      "groupPositions": [
+        0.0306,
+        0.10135,
+        0.26,
+        0.60805
+      ],
+      "name": "Poland",
+      "stages": {
+        "champion": 0.0024,
+        "final": 0.00856,
+        "qf": 0.09661,
+        "r16": 0.27327,
+        "sf": 0.02988
+      }
+    },
+    {
+      "advancedAsThird": 0.17598,
+      "code": "NED",
+      "elo": 1973.0,
+      "group": "D",
+      "groupPositions": [
+        0.27724,
+        0.38721,
+        0.2367,
+        0.09885
+      ],
+      "name": "Netherlands",
+      "stages": {
+        "champion": 0.07593,
+        "final": 0.15773,
+        "qf": 0.5637,
+        "r16": 0.84043,
+        "sf": 0.30789
+      }
+    },
+    {
+      "advancedAsThird": 0.2559,
+      "code": "AUT",
+      "elo": 1863.0,
+      "group": "D",
+      "groupPositions": [
+        0.10531,
+        0.24171,
+        0.39347,
+        0.25951
+      ],
+      "name": "Austria",
+      "stages": {
+        "champion": 0.01887,
+        "final": 0.05001,
+        "qf": 0.30046,
+        "r16": 0.60292,
+        "sf": 0.12716
+      }
+    },
+    {
+      "advancedAsThird": 0.09128,
+      "code": "FRA",
+      "elo": 2076.0,
+      "group": "D",
+      "groupPositions": [
+        0.58685,
+        0.26973,
+        0.10983,
+        0.03359
+      ],
+      "name": "France",
+      "stages": {
+        "champion": 0.20006,
+        "final": 0.32987,
+        "qf": 0.76294,
+        "r16": 0.94786,
+        "sf": 0.51214
+      }
+    },
+    {
+      "advancedAsThird": 0.05826,
+      "code": "BEL",
+      "elo": 1988.0,
+      "group": "E",
+      "groupPositions": [
+        0.66493,
+        0.2487,
+        0.06877,
+        0.0176
+      ],
+      "name": "Belgium",
+      "stages": {
+        "champion": 0.08287,
+        "final": 0.16215,
+        "qf": 0.61483,
+        "r16": 0.97189,
+        "sf": 0.29977
+      }
+    },
+    {
+      "advancedAsThird": 0.2127,
+      "code": "SVK",
+      "elo": 1670.0,
+      "group": "E",
+      "groupPositions": [
+        0.04462,
+        0.16282,
+        0.38468,
+        0.40788
+      ],
+      "name": "Slovakia",
+      "stages": {
+        "champion": 0.00072,
+        "final": 0.0035,
+        "qf": 0.0744,
+        "r16": 0.42014,
+        "sf": 0.0157
+      }
+    },
+    {
+      "advancedAsThird": 0.18156,
+      "code": "ROU",
+      "elo": 1647.0,
+      "group": "E",
+      "groupPositions": [
+        0.03471,
+        0.13202,
+        0.34522,
+        0.48805
+      ],
+      "name": "Romania",
+      "stages": {
+        "champion": 0.00039,
+        "final": 0.00183,
+        "qf": 0.05579,
+        "r16": 0.34829,
+        "sf": 0.01066
+      }
+    },
+    {
+      "advancedAsThird": 0.14277,
+      "code": "UKR",
+      "elo": 1853.0,
+      "group": "E",
+      "groupPositions": [
+        0.25574,
+        0.45646,
+        0.20133,
+        0.08647
+      ],
+      "name": "Ukraine",
+      "stages": {
+        "champion": 0.01669,
+        "final": 0.04682,
+        "qf": 0.34304,
+        "r16": 0.85497,
+        "sf": 0.12478
+      }
+    },
+    {
+      "advancedAsThird": 0.20777,
+      "code": "TUR",
+      "elo": 1749.0,
+      "group": "F",
+      "groupPositions": [
+        0.10231,
+        0.29572,
+        0.33311,
+        0.26886
+      ],
+      "name": "Turkey",
+      "stages": {
+        "champion": 0.00301,
+        "final": 0.01056,
+        "qf": 0.12863,
+        "r16": 0.6058,
+        "sf": 0.03925
+      }
+    },
+    {
+      "advancedAsThird": 0.16119,
+      "code": "GEO",
+      "elo": 1665.0,
+      "group": "F",
+      "groupPositions": [
+        0.04436,
+        0.17153,
+        0.28929,
+        0.49482
+      ],
+      "name": "Georgia",
+      "stages": {
+        "champion": 0.00057,
+        "final": 0.00275,
+        "qf": 0.05492,
+        "r16": 0.37708,
+        "sf": 0.01272
+      }
+    },
+    {
+      "advancedAsThird": 0.05634,
+      "code": "POR",
+      "elo": 2002.0,
+      "group": "F",
+      "groupPositions": [
+        0.72315,
+        0.18972,
+        0.06679,
+        0.02034
+      ],
+      "name": "Portugal",
+      "stages": {
+        "champion": 0.10072,
+        "final": 0.19464,
+        "qf": 0.62391,
+        "r16": 0.96921,
+        "sf": 0.374
+      }
+    },
+    {
+      "advancedAsThird": 0.20049,
+      "code": "CZE",
+      "elo": 1776.0,
+      "group": "F",
+      "groupPositions": [
+        0.13018,
+        0.34303,
+        0.31081,
+        0.21598
+      ],
+      "name": "Czechia",
+      "stages": {
+        "champion": 0.00537,
+        "final": 0.01728,
+        "qf": 0.16077,
+        "r16": 0.6737,
+        "sf": 0.05477
+      }
+    }
+  ]
+}
